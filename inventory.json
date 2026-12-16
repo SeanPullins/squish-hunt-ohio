@@ -551,9 +551,9 @@
     {
       "store_id": 9,
       "toy_id": "flake",
-      "status": "Out",
-      "checked_at": "2026-12-16T04:47:00Z",
-      "source": "https://squishnearby.com/in-stock/needoh/oh/reynoldsburg"
+      "status": "Restock",
+      "checked_at": "2026-12-16T14:15:00Z",
+      "source": "https://squishnearby.com/in-stock/needoh/oh"
     },
     {
       "store_id": 9,
@@ -565,9 +565,9 @@
     {
       "store_id": 9,
       "toy_id": "glow",
-      "status": "Out",
-      "checked_at": "2026-12-16T04:47:00Z",
-      "source": "https://squishnearby.com/in-stock/needoh/oh/reynoldsburg"
+      "status": "Restock",
+      "checked_at": "2026-12-16T14:15:00Z",
+      "source": "https://squishnearby.com/in-stock/needoh/oh"
     },
     {
       "store_id": 9,
@@ -600,9 +600,9 @@
     {
       "store_id": 9,
       "toy_id": "glitter",
-      "status": "Out",
-      "checked_at": "2026-12-16T04:47:00Z",
-      "source": "https://squishnearby.com/in-stock/needoh/oh/reynoldsburg"
+      "status": "Restock",
+      "checked_at": "2026-12-16T14:15:00Z",
+      "source": "https://squishnearby.com/in-stock/needoh/oh"
     },
     {
       "store_id": 9,
