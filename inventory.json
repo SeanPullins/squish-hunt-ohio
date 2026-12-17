@@ -201,9 +201,9 @@
     {
       "store_id": 7,
       "toy_id": "glow",
-      "status": "Out",
-      "checked_at": "2026-12-17T04:10:00Z",
-      "source": "https://squishnearby.com/in-stock/needoh/oh/reynoldsburg"
+      "status": "Restock",
+      "checked_at": "2026-12-17T13:06:00Z",
+      "source": "https://squishnearby.com/in-stock/needoh/oh"
     },
     {
       "store_id": 7,
@@ -236,9 +236,9 @@
     {
       "store_id": 7,
       "toy_id": "glitter",
-      "status": "Out",
-      "checked_at": "2026-12-17T04:10:00Z",
-      "source": "https://squishnearby.com/in-stock/needoh/oh/reynoldsburg"
+      "status": "Restock",
+      "checked_at": "2026-12-17T13:06:00Z",
+      "source": "https://squishnearby.com/in-stock/needoh/oh"
     },
     {
       "store_id": 7,
